@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "image": "images/person1.jpg",
+    "prediction": "person",
+    "confidence": 0.94
+  },
+  {
+    "id": 2,
+    "image": "images/person2.jpg",
+    "prediction": "person",
+    "confidence": 0.81
+  },
+  {
+    "id": 3,
+    "image": "images/person3.jpg",
+    "prediction": "person",
+    "confidence": 0.67
+  }
+]
